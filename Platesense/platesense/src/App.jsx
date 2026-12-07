@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import "C:/Local/WebDevelopment/Platesense/style.css";
 import GarminCard from "./components/GarminCard";
+import FoodPhotoAnalyzer from "./components/FoodPhotoAnalyzer";
 
 const API_URL = "/api";
 
@@ -320,6 +321,36 @@ function App() {
       console.error(err);
       setError(err.message);
     }
+  }
+
+  // --------------------------------------------------
+  // Log food entries detected from photo analysis
+  // --------------------------------------------------
+
+  async function logScannedFoodItems(itemsToLog) {
+    const createdEntries = [];
+
+    for (const item of itemsToLog) {
+      const data = await apiRequest("/calories", {
+        method: "POST",
+        body: JSON.stringify({
+          food: item.food,
+          meal: item.meal,
+          calories: item.calories,
+        }),
+      });
+      createdEntries.push(data.entry || data);
+    }
+
+    setEntries((currentEntries) => [
+      ...createdEntries,
+      ...currentEntries,
+    ]);
+
+    setWeeklyEntries((currentWeekly) => [
+      ...createdEntries,
+      ...currentWeekly,
+    ]);
   }
 
   // --------------------------------------------------
@@ -688,6 +719,12 @@ function App() {
                 onChange={(e) => updateTarget(e.target.value)}
               />
             </div>
+
+            {/* AI Food Photo Calorie Scanner (MCP) */}
+            <FoodPhotoAnalyzer
+              apiRequest={apiRequest}
+              onLogFoodItems={logScannedFoodItems}
+            />
 
             {/* Add Calories */}
             <div className="add-card">

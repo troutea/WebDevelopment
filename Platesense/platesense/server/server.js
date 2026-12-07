@@ -29,7 +29,7 @@ app.use((req, res, next) => {
 });
 
 app.use(cors());
-app.use(express.json());
+app.use(express.json({ limit: "15mb" }));
 
 
 // ============================
@@ -47,6 +47,9 @@ const garminRoutes =
 
 const userRoutes =
   require("./routes/users");
+
+const foodAnalysisRoutes =
+  require("./routes/foodAnalysis");
 
 
 app.use(
@@ -67,6 +70,11 @@ app.use(
 app.use(
   "/api/garmin",
   garminRoutes
+);
+
+app.use(
+  "/api/food-analysis",
+  foodAnalysisRoutes
 );
 
 
