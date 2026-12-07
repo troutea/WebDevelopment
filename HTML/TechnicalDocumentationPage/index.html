@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Technical Documentation Page</title>
+     <link rel="stylesheet" href="./styles.css">
+  </head>
+
+  <body>
+    <nav id="navbar">
+      <header>Documentation</header>
+      <ul>
+        <li><a class="nav-link" href="#Introduction">Introduction</a></li>
+        <li><a class="nav-link" href="#Requirements">Requirements</a></li>
+        <li><a class="nav-link" href="#Installation">Installation</a></li>
+        <li><a class="nav-link" href="#Basic_Usage">Basic Usage</a></li>
+        <li><a class="nav-link" href="#Reference">Reference</a></li>
+      </ul>
+    </nav>
+
+    <main id="main-doc">
+      <section class="main-section" id="Introduction">
+        <header>Introduction</header>
+        <p>This page documents how to get started with the project.</p>
+        <p>It covers requirements, installation, usage and reference.</p>
+        <p>Read each section in order if you are new to the project.</p>
+      </section>
+
+      <section class="main-section" id="Requirements">
+        <header>Requirements</header>
+        <p>You will need the following tools installed.</p>
+        <ul>
+          <li>A modern web browser</li>
+          <li>A text editor such as VS Code</li>
+          <li>Git for downloading the project</li>
+        </ul>
+        <p>Check your Git version with <code>git --version</code> before you begin.</p>
+      </section>
+
+      <section class="main-section" id="Installation">
+        <header>Installation</header>
+        <p>Download the project files and open index.html in your browser.</p>
+        <code>git clone https://example.com/project.git</code>
+        <p>Then move into the folder using <code>cd project</code> and open it in your editor.</p>
+      </section>
+
+      <section class="main-section" id="Basic_Usage">
+        <header>Basic Usage</header>
+        <p>Edit the HTML file and refresh the browser to see your changes.</p>
+        <ul>
+          <li>Save your file</li>
+          <li>Refresh the browser</li>
+          <li>Check the result</li>
+        </ul>
+        <p>Start a local server with <code>npx serve</code> if you prefer.</p>
+      </section>
+
+      <section class="main-section" id="Reference">
+        <header>Reference</header>
+        <p>See the official documentation for more details.</p>
+        <p>Each section can be linked to directly, for example <code>#Reference</code>.</p>
+        <code>console.log("Hello, world!");</code>
+      </section>
+    </main>
+  </body>
+</html>
