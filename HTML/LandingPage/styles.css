@@ -1,0 +1,29 @@
+#nav-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: #222;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.nav-link {
+  color: white;
+  margin: 1rem;
+}
+
+section {
+  min-height: 100vh;
+}
+
+@media (max-width: 600px) {
+  #nav-bar {
+    text-align: center;
+  }
+
+  .nav-link {
+    display: block;
+  }
+}
