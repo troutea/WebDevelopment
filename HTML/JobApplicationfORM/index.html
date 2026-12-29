@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./styles.css" />
+  <title>Job Application Form</title>
+</head>
+<body>
+  <div class="container">
+    <form>
+      <label for="name">Full Name:</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="position">Position:</label>
+      <select id="position" name="position" required>
+        <option value="">Select a position</option>
+        <option value="parent">Parent</option>
+        <option value="guardian">Guardian</option>
+        <option value="other">Other</option>
+      </select>
+
+      <fieldset class="radio-group">
+        <legend>Availability</legend>
+
+        <input type="radio" id="weekdays" name="availability" value="weekdays" required>
+        <label for="weekdays">Weekdays</label>
+
+        <input type="radio" id="weekends" name="availability" value="weekends">
+        <label for="weekends">Weekends</label>
+
+        <input type="radio" id="both" name="availability" value="both">
+        <label for="both">Both</label>
+      </fieldset>
+
+      <label for="message">Message:</label>
+      <textarea id="message" name="message" rows="4" cols="50"></textarea>
+
+      <button class="submit-btn" type="submit">Submit Form</button>
+    </form>
+  </div>
+</body>
+</html>

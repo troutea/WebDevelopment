@@ -1,0 +1,34 @@
+
+
+input:focus, textarea:focus {
+  border-color: lightgreen;
+  outline: none;
+}
+
+input:invalid, select:invalid, textarea:invalid {
+  border-color: red;
+}
+
+input:valid, select:valid, textarea:valid {
+  border-color: green;
+}
+
+button:hover {
+  background-color: midnightblue;
+}
+
+
+
+.radio-group input[type="radio"]:checked {
+  border-color: lightgreen;
+  background-color: lightgreen;
+  box-shadow: 0 0 5px lightgreen;
+  
+}
+.radio-group input[type="radio"]:checked + label {
+  color: lightgreen;
+}
+
+input:first-of-type {
+  border-color: royalblue;
+}
