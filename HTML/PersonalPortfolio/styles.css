@@ -1,0 +1,13 @@
+@media (max-width: 600px) {
+  #navbar {
+    text-align: center;
+  }
+}
+
+#navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: white;
+}
